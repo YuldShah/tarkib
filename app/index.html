@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tarkib</title>
+<meta name="description" content="Mahsulot yorligʻini suratga oling: shakar, tuz, yogʻ va qoʻshimchalar boʻyicha 0–100 ball va sabablari oʻzbek tilida.">
+<meta name="theme-color" content="#F3F7EF">
+<link rel="manifest" href="manifest.webmanifest?v=11302225">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Tarkib">
+<link rel="apple-touch-icon" href="icons/icon-180.png?v=11302225">
+<link rel="preload" href="fonts/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" type="image/png" href="icons/favicon.png?v=11302225">
+<link rel="stylesheet" href="styles.css?v=11302225">
+</head>
+<body>
+<div class="app">
+  <header class="appbar">
+    <div class="appbar-in">
+      <button type="button" class="iconbtn" id="back" hidden></button>
+      <img class="logo" id="mark" src="icons/logo.png?v=11302225" width="30" height="30" alt="">
+      <h1 class="apptitle" id="title">Tarkib</h1>
+      <div class="langsel">
+        <button type="button" class="langbtn" id="langbtn" aria-haspopup="menu" aria-expanded="false" aria-controls="langmenu"><span data-icon="globe"></span><span id="langcur">Oʻzbekcha</span><span class="chev" data-icon="down"></span></button>
+        <div class="langmenu" id="langmenu" role="menu" hidden>
+          <button type="button" role="menuitemradio" data-lang="uz" aria-checked="true"><span>Oʻzbekcha</span><span class="tick" data-icon="check"></span></button>
+          <button type="button" role="menuitemradio" data-lang="ru" aria-checked="false"><span>Русский</span><span class="tick" data-icon="check"></span></button>
+        </div>
+      </div>
+    </div>
+    <div class="loadbar" id="loadbar" hidden><i></i></div>
+  </header>
+  <main id="view" tabindex="-1"></main>
+</div>
+<nav class="tabbar" aria-label="Asosiy">
+  <span class="tabpill" id="tabpill" aria-hidden="true"></span>
+  <a href="#/" data-route="check"><span data-icon="scan"></span><span data-i18n="nav.check">Tekshirish</span></a>
+  <a href="#/history" data-route="history"><span data-icon="clock"></span><span data-i18n="nav.history">Tarix</span></a>
+  <button type="button" class="fab" id="fab" aria-label="Yorliqni suratga olish"><span data-icon="camera"></span></button>
+  <a href="#/me" data-route="me"><span data-icon="user"></span><span data-i18n="nav.me">Men uchun</span></a>
+  <a href="#/how" data-route="how"><span data-icon="book"></span><span data-i18n="nav.how">Qoidalar</span></a>
+</nav>
+<input class="hide" id="cam" type="file" accept="image/*" capture="environment">
+<input class="hide" id="pick" type="file" accept="image/*">
+<div id="sheets"></div>
+<script type="module" src="js/app.js?v=11302225"></script>
+</body>
+</html>
