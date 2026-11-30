@@ -1,0 +1,1138 @@
+[
+ {
+  "code": "E102",
+  "uz": "Tartrazin (sariq bo'yoq)",
+  "ru": "Тартразин (жёлтый краситель)",
+  "level": "caution",
+  "note_uz": "YeI qonunchiligi bu bo'yoq bor mahsulotga «bolalarning faolligi va diqqatiga salbiy ta'sir qilishi mumkin» degan ogohlantirishni majburiy qiladi.",
+  "note_ru": "В ЕС продукт с этим красителем обязан нести предупреждение «может отрицательно влиять на активность и внимание детей».",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R1333",
+  "aliases": [
+   "tartrazin",
+   "тартразин"
+  ],
+  "child": true
+ },
+ {
+  "code": "E104",
+  "uz": "Xinolin sariq",
+  "ru": "Хинолиновый жёлтый",
+  "level": "caution",
+  "note_uz": "YeI qonunchiligi bu bo'yoq bor mahsulotga «bolalarning faolligi va diqqatiga salbiy ta'sir qilishi mumkin» degan ogohlantirishni majburiy qiladi.",
+  "note_ru": "В ЕС продукт с этим красителем обязан нести предупреждение «может отрицательно влиять на активность и внимание детей».",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R1333",
+  "aliases": [
+   "хинолиновый"
+  ],
+  "child": true
+ },
+ {
+  "code": "E110",
+  "uz": "«Quyosh botishi» sariq",
+  "ru": "Жёлтый «солнечный закат»",
+  "level": "caution",
+  "note_uz": "YeI qonunchiligi bu bo'yoq bor mahsulotga «bolalarning faolligi va diqqatiga salbiy ta'sir qilishi mumkin» degan ogohlantirishni majburiy qiladi.",
+  "note_ru": "В ЕС продукт с этим красителем обязан нести предупреждение «может отрицательно влиять на активность и внимание детей».",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R1333",
+  "aliases": [
+   "солнечный закат"
+  ],
+  "child": true
+ },
+ {
+  "code": "E122",
+  "uz": "Azorubin (qizil)",
+  "ru": "Азорубин (кармуазин)",
+  "level": "caution",
+  "note_uz": "YeI qonunchiligi bu bo'yoq bor mahsulotga «bolalarning faolligi va diqqatiga salbiy ta'sir qilishi mumkin» degan ogohlantirishni majburiy qiladi.",
+  "note_ru": "В ЕС продукт с этим красителем обязан нести предупреждение «может отрицательно влиять на активность и внимание детей».",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R1333",
+  "aliases": [
+   "azorubin",
+   "азорубин",
+   "кармуазин"
+  ],
+  "child": true
+ },
+ {
+  "code": "E124",
+  "uz": "Ponso 4R (qizil)",
+  "ru": "Понсо 4R",
+  "level": "caution",
+  "note_uz": "YeI qonunchiligi bu bo'yoq bor mahsulotga «bolalarning faolligi va diqqatiga salbiy ta'sir qilishi mumkin» degan ogohlantirishni majburiy qiladi.",
+  "note_ru": "В ЕС продукт с этим красителем обязан нести предупреждение «может отрицательно влиять на активность и внимание детей».",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R1333",
+  "aliases": [
+   "понсо"
+  ],
+  "child": true
+ },
+ {
+  "code": "E129",
+  "uz": "Allura qizil AC",
+  "ru": "Красный очаровательный AC",
+  "level": "caution",
+  "note_uz": "YeI qonunchiligi bu bo'yoq bor mahsulotga «bolalarning faolligi va diqqatiga salbiy ta'sir qilishi mumkin» degan ogohlantirishni majburiy qiladi.",
+  "note_ru": "В ЕС продукт с этим красителем обязан нести предупреждение «может отрицательно влиять на активность и внимание детей».",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R1333",
+  "aliases": [
+   "allura",
+   "аллура"
+  ],
+  "child": true
+ },
+ {
+  "code": "E171",
+  "uz": "Titan dioksidi (oq bo'yoq)",
+  "ru": "Диоксид титана",
+  "level": "avoid",
+  "note_uz": "EFSA 2021-yilda uni oziq-ovqat qo'shimchasi sifatida endi xavfsiz deb hisoblamadi; YeIda 2022-yildan taqiqlangan.",
+  "note_ru": "EFSA в 2021 году перестала считать его безопасной пищевой добавкой; в ЕС запрещён с 2022 года.",
+  "source": "https://www.efsa.europa.eu/en/news/titanium-dioxide-e171-no-longer-considered-safe-when-used-food-additive",
+  "aliases": [
+   "titan dioksid",
+   "диоксид титана"
+  ],
+  "source2": "https://eur-lex.europa.eu/eli/reg/2022/63/oj"
+ },
+ {
+  "code": "E249",
+  "uz": "Kaliy nitrit",
+  "ru": "Нитрит калия",
+  "level": "caution",
+  "note_uz": "Kolbasa va dudlangan go'shtda konservant. EFSA (2017) amaldagi me'yorni xavfsiz dedi, lekin nitrozaminlar hosil bo'lishi haqida ogohlantirdi.",
+  "note_ru": "Консервант в колбасах и копченостях. EFSA (2017) признала текущие нормы безопасными, но указала на риск образования нитрозаминов.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170615",
+  "aliases": [
+   "нитрит калия"
+  ]
+ },
+ {
+  "code": "E250",
+  "uz": "Natriy nitrit",
+  "ru": "Нитрит натрия",
+  "level": "caution",
+  "note_uz": "Kolbasa va dudlangan go'shtda konservant. EFSA (2017) amaldagi me'yorni xavfsiz dedi, lekin nitrozaminlar hosil bo'lishi haqida ogohlantirdi.",
+  "note_ru": "Консервант в колбасах и копченостях. EFSA (2017) признала текущие нормы безопасными, но указала на риск образования нитрозаминов.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170615",
+  "aliases": [
+   "natriy nitrit",
+   "нитрит натрия"
+  ]
+ },
+ {
+  "code": "E251",
+  "uz": "Natriy nitrat",
+  "ru": "Нитрат натрия",
+  "level": "caution",
+  "note_uz": "Kolbasa va dudlangan go'shtda konservant. EFSA (2017) amaldagi me'yorni xavfsiz dedi, lekin nitrozaminlar hosil bo'lishi haqida ogohlantirdi.",
+  "note_ru": "Консервант в колбасах и копченостях. EFSA (2017) признала текущие нормы безопасными, но указала на риск образования нитрозаминов.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170615",
+  "aliases": [
+   "нитрат натрия"
+  ]
+ },
+ {
+  "code": "E252",
+  "uz": "Kaliy nitrat",
+  "ru": "Нитрат калия",
+  "level": "caution",
+  "note_uz": "Kolbasa va dudlangan go'shtda konservant. EFSA (2017) amaldagi me'yorni xavfsiz dedi, lekin nitrozaminlar hosil bo'lishi haqida ogohlantirdi.",
+  "note_ru": "Консервант в колбасах и копченостях. EFSA (2017) признала текущие нормы безопасными, но указала на риск образования нитрозаминов.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170615",
+  "aliases": [
+   "нитрат калия"
+  ]
+ },
+ {
+  "code": "E951",
+  "uz": "Aspartam (shirinlashtiruvchi)",
+  "ru": "Аспартам",
+  "level": "caution",
+  "note_uz": "IARC 2023-yilda «saraton keltirib chiqarishi mumkin» (2B) guruhiga kiritdi; JECFA kunlik me'yorni 40 mg/kg qoldirdi. Fenilalanin manbai.",
+  "note_ru": "IARC в 2023 году отнесла к группе 2B «возможно канцерогенен»; JECFA сохранила допустимую дозу 40 мг/кг. Источник фенилаланина.",
+  "source": "https://www.who.int/news/item/14-07-2023-aspartame-hazard-and-risk-assessment-results-released",
+  "aliases": [
+   "aspartam",
+   "аспартам"
+  ],
+  "sweetener": true
+ },
+ {
+  "code": "E950",
+  "uz": "Atsesulfam K",
+  "ru": "Ацесульфам калия",
+  "level": "note",
+  "note_uz": "Shakarsiz shirinlashtiruvchi. JSST (2023) vazn nazorati uchun bunday shirinlashtiruvchilarni tavsiya qilmaydi.",
+  "note_ru": "Некалорийный подсластитель. ВОЗ (2023) не рекомендует такие подсластители для контроля веса.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline",
+  "aliases": [
+   "атсесульфам",
+   "ацесульфам",
+   "acesulfam"
+  ],
+  "sweetener": true
+ },
+ {
+  "code": "E952",
+  "uz": "Siklamat",
+  "ru": "Цикламат",
+  "level": "note",
+  "note_uz": "Shakarsiz shirinlashtiruvchi. JSST (2023) vazn nazorati uchun bunday shirinlashtiruvchilarni tavsiya qilmaydi.",
+  "note_ru": "Некалорийный подсластитель. ВОЗ (2023) не рекомендует такие подсластители для контроля веса.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline",
+  "aliases": [
+   "цикламат",
+   "siklamat"
+  ],
+  "sweetener": true
+ },
+ {
+  "code": "E954",
+  "uz": "Saxarin",
+  "ru": "Сахарин",
+  "level": "note",
+  "note_uz": "Shakarsiz shirinlashtiruvchi. JSST (2023) vazn nazorati uchun bunday shirinlashtiruvchilarni tavsiya qilmaydi.",
+  "note_ru": "Некалорийный подсластитель. ВОЗ (2023) не рекомендует такие подсластители для контроля веса.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline",
+  "aliases": [
+   "сахарин",
+   "saxarin"
+  ],
+  "sweetener": true
+ },
+ {
+  "code": "E955",
+  "uz": "Sukraloza",
+  "ru": "Сукралоза",
+  "level": "note",
+  "note_uz": "Shakarsiz shirinlashtiruvchi. JSST (2023) vazn nazorati uchun bunday shirinlashtiruvchilarni tavsiya qilmaydi.",
+  "note_ru": "Некалорийный подсластитель. ВОЗ (2023) не рекомендует такие подсластители для контроля веса.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline",
+  "aliases": [
+   "сукралоз",
+   "sukraloza",
+   "sucralose"
+  ],
+  "sweetener": true
+ },
+ {
+  "code": "E960",
+  "uz": "Steviol glikozidlari (steviya)",
+  "ru": "Стевиол гликозиды (стевия)",
+  "level": "note",
+  "note_uz": "Shakarsiz shirinlashtiruvchi. JSST (2023) vazn nazorati uchun bunday shirinlashtiruvchilarni tavsiya qilmaydi.",
+  "note_ru": "Некалорийный подсластитель. ВОЗ (2023) не рекомендует такие подсластители для контроля веса.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline",
+  "aliases": [
+   "стевия",
+   "steviya",
+   "stevia"
+  ],
+  "sweetener": true
+ },
+ {
+  "code": "E961",
+  "uz": "Neotam",
+  "ru": "Неотам",
+  "level": "note",
+  "note_uz": "Shakarsiz shirinlashtiruvchi. JSST (2023) vazn nazorati uchun bunday shirinlashtiruvchilarni tavsiya qilmaydi.",
+  "note_ru": "Некалорийный подсластитель. ВОЗ (2023) не рекомендует такие подсластители для контроля веса.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline",
+  "aliases": [
+   "неотам"
+  ],
+  "sweetener": true
+ },
+ {
+  "code": "E965",
+  "uz": "Maltit",
+  "ru": "Мальтит",
+  "level": "note",
+  "note_uz": "Shakarsiz shirinlashtiruvchi. JSST (2023) vazn nazorati uchun bunday shirinlashtiruvchilarni tavsiya qilmaydi.",
+  "note_ru": "Некалорийный подсластитель. ВОЗ (2023) не рекомендует такие подсластители для контроля веса.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline",
+  "aliases": [
+   "мальтит"
+  ],
+  "sweetener": true
+ },
+ {
+  "code": "E967",
+  "uz": "Ksilit",
+  "ru": "Ксилит",
+  "level": "note",
+  "note_uz": "Shakarsiz shirinlashtiruvchi. JSST (2023) vazn nazorati uchun bunday shirinlashtiruvchilarni tavsiya qilmaydi.",
+  "note_ru": "Некалорийный подсластитель. ВОЗ (2023) не рекомендует такие подсластители для контроля веса.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline",
+  "aliases": [
+   "ксилит"
+  ],
+  "sweetener": true
+ },
+ {
+  "code": "E420",
+  "uz": "Sorbit",
+  "ru": "Сорбит",
+  "level": "note",
+  "note_uz": "Shakarsiz shirinlashtiruvchi. JSST (2023) vazn nazorati uchun bunday shirinlashtiruvchilarni tavsiya qilmaydi.",
+  "note_ru": "Некалорийный подсластитель. ВОЗ (2023) не рекомендует такие подсластители для контроля веса.",
+  "source": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline",
+  "aliases": [
+   "сорбит"
+  ],
+  "sweetener": true
+ },
+ {
+  "code": "E621",
+  "uz": "Natriy glutamat (ta'm kuchaytirgich)",
+  "ru": "Глутамат натрия",
+  "level": "note",
+  "note_uz": "Ta'm kuchaytirgich. EFSA (2017) glutamatlar uchun kunlik me'yor belgiladi va ko'p iste'mol qiluvchilarda u oshishi mumkinligini aytdi. Odatda sho'r mahsulotlarda bo'ladi.",
+  "note_ru": "Усилитель вкуса. EFSA (2017) установила допустимую суточную дозу глутаматов и отметила, что у части людей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170712",
+  "aliases": [
+   "глутамат натрия",
+   "natriy glutamat",
+   "glutamat"
+  ]
+ },
+ {
+  "code": "E627",
+  "uz": "Natriy guanilat",
+  "ru": "Гуанилат натрия",
+  "level": "note",
+  "note_uz": "Ta'm kuchaytirgich. EFSA (2017) glutamatlar uchun kunlik me'yor belgiladi va ko'p iste'mol qiluvchilarda u oshishi mumkinligini aytdi. Odatda sho'r mahsulotlarda bo'ladi.",
+  "note_ru": "Усилитель вкуса. EFSA (2017) установила допустимую суточную дозу глутаматов и отметила, что у части людей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170712",
+  "aliases": [
+   "гуанилат"
+  ]
+ },
+ {
+  "code": "E631",
+  "uz": "Natriy inozinat",
+  "ru": "Инозинат натрия",
+  "level": "note",
+  "note_uz": "Ta'm kuchaytirgich. EFSA (2017) glutamatlar uchun kunlik me'yor belgiladi va ko'p iste'mol qiluvchilarda u oshishi mumkinligini aytdi. Odatda sho'r mahsulotlarda bo'ladi.",
+  "note_ru": "Усилитель вкуса. EFSA (2017) установила допустимую суточную дозу глутаматов и отметила, что у части людей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170712",
+  "aliases": [
+   "инозинат"
+  ]
+ },
+ {
+  "code": "E635",
+  "uz": "Natriy ribonukleotidlar",
+  "ru": "Рибонуклеотиды натрия",
+  "level": "note",
+  "note_uz": "Ta'm kuchaytirgich. EFSA (2017) glutamatlar uchun kunlik me'yor belgiladi va ko'p iste'mol qiluvchilarda u oshishi mumkinligini aytdi. Odatda sho'r mahsulotlarda bo'ladi.",
+  "note_ru": "Усилитель вкуса. EFSA (2017) установила допустимую суточную дозу глутаматов и отметила, что у части людей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/press/news/170712",
+  "aliases": [
+   "рибонуклеотид"
+  ]
+ },
+ {
+  "code": "E338",
+  "uz": "Fosfat kislota",
+  "ru": "Ортофосфорная кислота",
+  "level": "note",
+  "note_uz": "Fosfatlar. EFSA (2019) umumiy kunlik me'yor belgiladi; bolalar va ko'p iste'mol qiluvchilarda u oshishi mumkin.",
+  "note_ru": "Фосфаты. EFSA (2019) установила общую суточную норму; у детей и активных потребителей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/news/phosphates-food-additives-safety-re-evaluated",
+  "aliases": [
+   "ортофосфорн"
+  ]
+ },
+ {
+  "code": "E339",
+  "uz": "Natriy fosfatlar",
+  "ru": "Фосфаты натрия",
+  "level": "note",
+  "note_uz": "Fosfatlar. EFSA (2019) umumiy kunlik me'yor belgiladi; bolalar va ko'p iste'mol qiluvchilarda u oshishi mumkin.",
+  "note_ru": "Фосфаты. EFSA (2019) установила общую суточную норму; у детей и активных потребителей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/news/phosphates-food-additives-safety-re-evaluated",
+  "aliases": []
+ },
+ {
+  "code": "E340",
+  "uz": "Kaliy fosfatlar",
+  "ru": "Фосфаты калия",
+  "level": "note",
+  "note_uz": "Fosfatlar. EFSA (2019) umumiy kunlik me'yor belgiladi; bolalar va ko'p iste'mol qiluvchilarda u oshishi mumkin.",
+  "note_ru": "Фосфаты. EFSA (2019) установила общую суточную норму; у детей и активных потребителей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/news/phosphates-food-additives-safety-re-evaluated",
+  "aliases": []
+ },
+ {
+  "code": "E341",
+  "uz": "Kalsiy fosfatlar",
+  "ru": "Фосфаты кальция",
+  "level": "note",
+  "note_uz": "Fosfatlar. EFSA (2019) umumiy kunlik me'yor belgiladi; bolalar va ko'p iste'mol qiluvchilarda u oshishi mumkin.",
+  "note_ru": "Фосфаты. EFSA (2019) установила общую суточную норму; у детей и активных потребителей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/news/phosphates-food-additives-safety-re-evaluated",
+  "aliases": []
+ },
+ {
+  "code": "E450",
+  "uz": "Difosfatlar",
+  "ru": "Дифосфаты",
+  "level": "note",
+  "note_uz": "Fosfatlar. EFSA (2019) umumiy kunlik me'yor belgiladi; bolalar va ko'p iste'mol qiluvchilarda u oshishi mumkin.",
+  "note_ru": "Фосфаты. EFSA (2019) установила общую суточную норму; у детей и активных потребителей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/news/phosphates-food-additives-safety-re-evaluated",
+  "aliases": []
+ },
+ {
+  "code": "E451",
+  "uz": "Trifosfatlar",
+  "ru": "Трифосфаты",
+  "level": "note",
+  "note_uz": "Fosfatlar. EFSA (2019) umumiy kunlik me'yor belgiladi; bolalar va ko'p iste'mol qiluvchilarda u oshishi mumkin.",
+  "note_ru": "Фосфаты. EFSA (2019) установила общую суточную норму; у детей и активных потребителей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/news/phosphates-food-additives-safety-re-evaluated",
+  "aliases": []
+ },
+ {
+  "code": "E452",
+  "uz": "Polifosfatlar",
+  "ru": "Полифосфаты",
+  "level": "note",
+  "note_uz": "Fosfatlar. EFSA (2019) umumiy kunlik me'yor belgiladi; bolalar va ko'p iste'mol qiluvchilarda u oshishi mumkin.",
+  "note_ru": "Фосфаты. EFSA (2019) установила общую суточную норму; у детей и активных потребителей она может превышаться.",
+  "source": "https://www.efsa.europa.eu/en/news/phosphates-food-additives-safety-re-evaluated",
+  "aliases": []
+ },
+ {
+  "code": "E220",
+  "uz": "Oltingugurt dioksidi",
+  "ru": "Диоксид серы",
+  "level": "note",
+  "note_uz": "Sulfitlar: YeIda allergen sifatida yorliqda alohida ko'rsatilishi shart (10 mg/kg dan ortiq bo'lsa).",
+  "note_ru": "Сульфиты: в ЕС обязательно указываются как аллерген (свыше 10 мг/кг).",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169",
+  "aliases": [
+   "диоксид серы"
+  ]
+ },
+ {
+  "code": "E221",
+  "uz": "Natriy sulfit",
+  "ru": "Сульфит натрия",
+  "level": "note",
+  "note_uz": "Sulfitlar: YeIda allergen sifatida yorliqda alohida ko'rsatilishi shart (10 mg/kg dan ortiq bo'lsa).",
+  "note_ru": "Сульфиты: в ЕС обязательно указываются как аллерген (свыше 10 мг/кг).",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169",
+  "aliases": []
+ },
+ {
+  "code": "E223",
+  "uz": "Natriy metabisulfit",
+  "ru": "Метабисульфит натрия",
+  "level": "note",
+  "note_uz": "Sulfitlar: YeIda allergen sifatida yorliqda alohida ko'rsatilishi shart (10 mg/kg dan ortiq bo'lsa).",
+  "note_ru": "Сульфиты: в ЕС обязательно указываются как аллерген (свыше 10 мг/кг).",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169",
+  "aliases": [
+   "метабисульфит"
+  ]
+ },
+ {
+  "code": "E224",
+  "uz": "Kaliy metabisulfit",
+  "ru": "Метабисульфит калия",
+  "level": "note",
+  "note_uz": "Sulfitlar: YeIda allergen sifatida yorliqda alohida ko'rsatilishi shart (10 mg/kg dan ortiq bo'lsa).",
+  "note_ru": "Сульфиты: в ЕС обязательно указываются как аллерген (свыше 10 мг/кг).",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169",
+  "aliases": []
+ },
+ {
+  "code": "E228",
+  "uz": "Kaliy bisulfit",
+  "ru": "Бисульфит калия",
+  "level": "note",
+  "note_uz": "Sulfitlar: YeIda allergen sifatida yorliqda alohida ko'rsatilishi shart (10 mg/kg dan ortiq bo'lsa).",
+  "note_ru": "Сульфиты: в ЕС обязательно указываются как аллерген (свыше 10 мг/кг).",
+  "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169",
+  "aliases": []
+ },
+ {
+  "code": "E120",
+  "uz": "Karmin (qizil bo'yoq, hasharotdan)",
+  "ru": "Кармин (кошениль)",
+  "level": "ok",
+  "note_uz": "Koshenil hasharotidan olinadi.",
+  "note_ru": "Получают из насекомых кошенили.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "кармин",
+   "кошенил",
+   "karmin"
+  ],
+  "animal": true
+ },
+ {
+  "code": "E904",
+  "uz": "Shellak (yaltiratgich)",
+  "ru": "Шеллак",
+  "level": "ok",
+  "note_uz": "Hasharot ajratmasidan olinadi.",
+  "note_ru": "Получают из выделений насекомых.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "шеллак"
+  ],
+  "animal": true
+ },
+ {
+  "code": "E542",
+  "uz": "Suyak fosfati",
+  "ru": "Костный фосфат",
+  "level": "ok",
+  "note_uz": "Hayvon suyagidan olinadi.",
+  "note_ru": "Получают из костей животных.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "костный фосфат"
+  ],
+  "animal": true
+ },
+ {
+  "code": "E471",
+  "uz": "Yog' kislotalarining mono- va diglitseridlari",
+  "ru": "Моно- и диглицериды жирных кислот",
+  "level": "ok",
+  "note_uz": "Emulgator. O'simlik yoki hayvon yog'idan bo'lishi mumkin; manbasi yorliqda odatda yozilmaydi.",
+  "note_ru": "Эмульгатор. Может быть растительного или животного происхождения; источник на этикетке обычно не указан.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "моно- и диглицерид",
+   "моно и диглицерид"
+  ],
+  "animal": "maybe"
+ },
+ {
+  "code": "E100",
+  "uz": "Kurkumin",
+  "ru": "Куркумин",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E101",
+  "uz": "Riboflavin",
+  "ru": "Рибофлавин",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E132",
+  "uz": "Indigotin",
+  "ru": "Индигокармин",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E133",
+  "uz": "Yorqin ko'k FCF",
+  "ru": "Бриллиантовый голубой",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E140",
+  "uz": "Xlorofill",
+  "ru": "Хлорофилл",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E141",
+  "uz": "Xlorofill mis komplekslari",
+  "ru": "Медные комплексы хлорофилла",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E150a",
+  "uz": "Karamel rangi",
+  "ru": "Сахарный колер I",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E150b",
+  "uz": "Karamel rangi",
+  "ru": "Сахарный колер II",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E150c",
+  "uz": "Karamel rangi (ammiakli)",
+  "ru": "Сахарный колер III",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E150d",
+  "uz": "Karamel rangi (sulfit-ammiakli)",
+  "ru": "Сахарный колер IV",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "сахарный колер"
+  ]
+ },
+ {
+  "code": "E160a",
+  "uz": "Karotinlar",
+  "ru": "Каротины",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E160b",
+  "uz": "Annato",
+  "ru": "Аннато",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E160c",
+  "uz": "Paprika ekstrakti",
+  "ru": "Экстракт паприки",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E162",
+  "uz": "Lavlagi qizili",
+  "ru": "Свекольный красный",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E163",
+  "uz": "Antotsianlar",
+  "ru": "Антоцианы",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E170",
+  "uz": "Kalsiy karbonat",
+  "ru": "Карбонат кальция",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E200",
+  "uz": "Sorbin kislota",
+  "ru": "Сорбиновая кислота",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E202",
+  "uz": "Kaliy sorbat",
+  "ru": "Сорбат калия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "сорбат калия"
+  ]
+ },
+ {
+  "code": "E211",
+  "uz": "Natriy benzoat",
+  "ru": "Бензоат натрия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "бензоат натрия"
+  ]
+ },
+ {
+  "code": "E260",
+  "uz": "Sirka kislota",
+  "ru": "Уксусная кислота",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E270",
+  "uz": "Sut kislotasi",
+  "ru": "Молочная кислота",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E282",
+  "uz": "Kalsiy propionat",
+  "ru": "Пропионат кальция",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E290",
+  "uz": "Karbonat angidrid",
+  "ru": "Диоксид углерода",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E296",
+  "uz": "Olma kislotasi",
+  "ru": "Яблочная кислота",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E300",
+  "uz": "Askorbin kislota (C vitamini)",
+  "ru": "Аскорбиновая кислота",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "аскорбинов"
+  ]
+ },
+ {
+  "code": "E301",
+  "uz": "Natriy askorbat",
+  "ru": "Аскорбат натрия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E306",
+  "uz": "Tokoferollar (E vitamini)",
+  "ru": "Токоферолы",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E307",
+  "uz": "Alfa-tokoferol",
+  "ru": "Альфа-токоферол",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E319",
+  "uz": "TBHQ (antioksidant)",
+  "ru": "Трет-бутилгидрохинон",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E320",
+  "uz": "BHA (antioksidant)",
+  "ru": "Бутилгидроксианизол",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E322",
+  "uz": "Letsitinlar",
+  "ru": "Лецитины",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "лецитин",
+   "letsitin",
+   "lecithin"
+  ]
+ },
+ {
+  "code": "E325",
+  "uz": "Natriy laktat",
+  "ru": "Лактат натрия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E330",
+  "uz": "Limon kislotasi",
+  "ru": "Лимонная кислота",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "лимонная кислота",
+   "limon kislota"
+  ]
+ },
+ {
+  "code": "E331",
+  "uz": "Natriy sitratlar",
+  "ru": "Цитраты натрия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E332",
+  "uz": "Kaliy sitratlar",
+  "ru": "Цитраты калия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E333",
+  "uz": "Kalsiy sitratlar",
+  "ru": "Цитраты кальция",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E401",
+  "uz": "Natriy alginat",
+  "ru": "Альгинат натрия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E406",
+  "uz": "Agar",
+  "ru": "Агар",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E407",
+  "uz": "Karragenan",
+  "ru": "Каррагинан",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "каррагинан"
+  ]
+ },
+ {
+  "code": "E410",
+  "uz": "Chigirtka daraxti saqichi",
+  "ru": "Камедь рожкового дерева",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E412",
+  "uz": "Guar saqichi",
+  "ru": "Гуаровая камедь",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E414",
+  "uz": "Arab saqichi",
+  "ru": "Гуммиарабик",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E415",
+  "uz": "Ksantan saqichi",
+  "ru": "Ксантановая камедь",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E422",
+  "uz": "Glitserin",
+  "ru": "Глицерин",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E440",
+  "uz": "Pektinlar",
+  "ru": "Пектины",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "пектин"
+  ]
+ },
+ {
+  "code": "E450i",
+  "uz": "Natriy pirofosfat",
+  "ru": "Пирофосфат натрия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E460",
+  "uz": "Tsellyuloza",
+  "ru": "Целлюлоза",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E466",
+  "uz": "Karboksimetiltsellyuloza",
+  "ru": "Карбоксиметилцеллюлоза",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E472e",
+  "uz": "DATEM emulgatori",
+  "ru": "Эфиры диацетилвинной кислоты",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E476",
+  "uz": "Poliglitserin polirisinoleat",
+  "ru": "Полиглицерин полирицинолеат",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E481",
+  "uz": "Natriy stearoil laktilat",
+  "ru": "Стеароиллактилат натрия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E492",
+  "uz": "Sorbitan tristearat",
+  "ru": "Сорбитан тристеарат",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E500",
+  "uz": "Natriy karbonatlar (soda)",
+  "ru": "Карбонаты натрия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": [
+   "пищевая сода"
+  ]
+ },
+ {
+  "code": "E501",
+  "uz": "Kaliy karbonatlar",
+  "ru": "Карбонаты калия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E503",
+  "uz": "Ammoniy karbonatlar",
+  "ru": "Карбонаты аммония",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E508",
+  "uz": "Kaliy xlorid",
+  "ru": "Хлорид калия",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E509",
+  "uz": "Kalsiy xlorid",
+  "ru": "Хлорид кальция",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E551",
+  "uz": "Kremniy dioksidi",
+  "ru": "Диоксид кремния",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E1422",
+  "uz": "Modifikatsiyalangan kraxmal",
+  "ru": "Модифицированный крахмал",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ },
+ {
+  "code": "E1442",
+  "uz": "Modifikatsiyalangan kraxmal",
+  "ru": "Модифицированный крахмал",
+  "level": "ok",
+  "note_uz": "YeIda ruxsat etilgan qo'shimcha.",
+  "note_ru": "Разрешённая в ЕС добавка.",
+  "source": "https://food.ec.europa.eu/safety/food-improvement-agents/additives/database_en",
+  "aliases": []
+ }
+]
