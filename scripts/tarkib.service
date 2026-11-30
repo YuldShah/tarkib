@@ -1,0 +1,18 @@
+# Example systemd unit. Copy to /etc/systemd/system/tarkib.service, adjust the paths,
+# put LLM_API_URL, LLM_API_KEY and LLM_MODEL in /etc/tarkib.env (chmod 600), then:
+#   systemctl daemon-reload && systemctl enable --now tarkib
+[Unit]
+Description=Tarkib (static app + label reader)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/tarkib
+ExecStart=/usr/bin/python3 -I /opt/tarkib/server/serve.py
+Environment=PORT=8795
+EnvironmentFile=/etc/tarkib.env
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

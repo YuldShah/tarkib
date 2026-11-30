@@ -1,0 +1,1 @@
+{ "name": "tarkib", "private": true, "type": "module", "scripts": { "test": "node --test tests/score.test.mjs", "start": "sh scripts/run.sh" } }
